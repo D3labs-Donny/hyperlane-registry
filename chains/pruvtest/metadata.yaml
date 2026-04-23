@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../schema.json
+blockExplorers:
+  - apiUrl: https://explorer.testnet.pruv.network
+    family: blockscout
+    name: explorerpruvtest
+    url: https://explorer.testnet.pruv.network
+chainId: 7336
+displayName: Pruv Testnet
+domainId: 7336
+index:
+  from: 1588576
+isTestnet: true
+name: pruvtest
+nativeToken:
+  decimals: 18
+  name: SEA
+  symbol: SEA
+protocol: ethereum
+rpcUrls:
+  - http: https://rpc.testnet.pruv.network
+technicalStack: other
