@@ -4357,6 +4357,24 @@ kaia:
   rpcUrls:
     - http: https://public-en.node.kaia.io
   technicalStack: other
+kairos:
+  blockExplorers:
+    - apiUrl: https://kairos.kaiascope.com/api
+      family: etherscan
+      name: Kaia Kairos Explorer
+      url: https://kairos.kaiascope.com
+  chainId: 1001
+  displayName: Kaia Kairos
+  domainId: 1001
+  isTestnet: true
+  name: kairos
+  nativeToken:
+    decimals: 18
+    name: Kaia
+    symbol: KLAY
+  protocol: ethereum
+  rpcUrls:
+    - http: https://public-en-kairos.node.kaia.io
 kalychain:
   blockExplorers:
     - apiUrl: https://kalyscan.io/api
@@ -6746,6 +6764,19 @@ proofofplay:
   rpcUrls:
     - http: https://rpc.apex.proofofplay.com
   technicalStack: arbitrumnitro
+pruvtest:
+  chainId: 7336
+  displayName: Pruv Testnet
+  domainId: 7336
+  isTestnet: true
+  name: pruvtest
+  nativeToken:
+    decimals: 18
+    name: PRUV
+    symbol: PRUV
+  protocol: ethereum
+  rpcUrls:
+    - http: https://rpc.pruv.network
 pulsechain:
   blockExplorers:
     - apiUrl: https://scan.pulsechain.box/api
