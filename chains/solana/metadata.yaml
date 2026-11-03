@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../schema.json
+# Solana mainnet as deployed by the PRUV bridge (custom Hyperlane domain,
+# distinct from upstream `solanamainnet` 1399811149).
+blockExplorers:
+  - apiUrl: https://solscan.io
+    family: other
+    name: Solscan
+    url: https://solscan.io
+blocks:
+  confirmations: 0
+  estimateBlockTime: 0.4
+  reorgPeriod: 0
+chainId: 1399811151
+displayName: Solana
+domainId: 1399811151
+index:
+  from: 0
+  mode: sequence
+isTestnet: false
+name: solana
+nativeToken:
+  decimals: 9
+  name: Solana
+  symbol: SOL
+protocol: sealevel
+rpcUrls:
+  - http: https://api.mainnet-beta.solana.com
