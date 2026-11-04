@@ -6764,6 +6764,31 @@ proofofplay:
   rpcUrls:
     - http: https://rpc.apex.proofofplay.com
   technicalStack: arbitrumnitro
+pruv:
+  blockExplorers:
+    - apiUrl: https://explorer.pruv.network/api
+      family: blockscout
+      name: PruvExplorer
+      url: https://explorer.pruv.network
+  blocks:
+    confirmations: 2
+    estimateBlockTime: 2
+    reorgPeriod: 2
+  chainId: 7337
+  displayName: Pruv
+  domainId: 7337
+  index:
+    from: 547
+  isTestnet: false
+  name: pruv
+  nativeToken:
+    decimals: 18
+    name: Pruv
+    symbol: PRUV
+  protocol: ethereum
+  rpcUrls:
+    - http: https://rpc.pruv.network
+  technicalStack: other
 pruvtest:
   chainId: 7336
   displayName: Pruv Testnet
@@ -7514,6 +7539,31 @@ snaxchain:
   rpcUrls:
     - http: https://mainnet.snaxchain.io
   technicalStack: opstack
+solana:
+  blockExplorers:
+    - apiUrl: https://solscan.io
+      family: other
+      name: Solscan
+      url: https://solscan.io
+  blocks:
+    confirmations: 0
+    estimateBlockTime: 0.4
+    reorgPeriod: 0
+  chainId: 1399811151
+  displayName: Solana
+  domainId: 1399811151
+  index:
+    from: 0
+    mode: sequence
+  isTestnet: false
+  name: solana
+  nativeToken:
+    decimals: 9
+    name: Solana
+    symbol: SOL
+  protocol: sealevel
+  rpcUrls:
+    - http: https://api.mainnet-beta.solana.com
 solanadevnet:
   blockExplorers:
     - apiUrl: https://explorer.solana.com?cluster=devnet

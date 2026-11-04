@@ -3984,6 +3984,37 @@ proofofplay:
   testRecipient: "0x2c61Cda929e4e2174cb10cd8e2724A9ceaD62E67"
   timelockController: "0x0000000000000000000000000000000000000000"
   validatorAnnounce: "0x062200d92dF6bB7bA89Ce4D6800110450f94784e"
+pruv:
+  domainRoutingIsmFactory: "0x514022A7a7df3E9a540a2b5325D59F7Fb71645b0"
+  interchainAccountRouter: "0x4f01e3212caAC1f7E792Df7573fD47bEE9234fa6"
+  interchainGasPaymaster: "0x6c6828673152eC307482e72B4a9ad9d84C1d761c"
+  mailbox: "0x449118E664f9B9289341CE375C80eF0041B113F4"
+  merkleTreeHook: "0x33551c77a580E2e6148AF2525Ae01868214c7db0"
+  proxyAdmin: "0x48BF957F5dd4a594B4ae89925B76703fF5Ee6d38"
+  staticAggregationHookFactory: "0x4998892f9E53B2a214D13999EA834914Fc44E2cF"
+  staticAggregationIsmFactory: "0x1d73f33C7f58E8877e604bc385F09114De780276"
+  staticMerkleRootMultisigIsmFactory: "0x9242AD47c2D632A4F5A8Ca000449EB3fa19CEfB7"
+  staticMerkleRootWeightedMultisigIsmFactory: "0xb332F46D220b28268358F1B6C3471aACC6Ea2e4b"
+  staticMessageIdMultisigIsmFactory: "0x027D74a381cBf250bC85eBd91deAbbE72061d22c"
+  staticMessageIdWeightedMultisigIsmFactory: "0xd02a05427182D6949d8D6595f8cB25EC91c621Ed"
+  testRecipient: "0xAced288fcB34c2885E9c4171Ab5360e530D47c35"
+  validatorAnnounce: "0x3C493b860903b8023F6aC32A83C77c35948b1369"
+pruvtest:
+  domainRoutingIsmFactory: "0x1eDe77ED8b93827C7793fa72053eC1F9A0393549"
+  interchainAccountIsm: "0xa51f6C4914A2C24377f7FF0D840Be087B5f69715"
+  interchainAccountRouter: "0x1977F5c20C2dd3741006E50F60Ab06E352cB52E8"
+  interchainGasPaymaster: "0x4D73607C4462cc0D3B2Ab93a7521CEfDB10f1EC5"
+  mailbox: "0x72364A5F747a4e6E17b13Be4b421b879E95D95E7"
+  merkleTreeHook: "0xA08C7fc82aD1565Ea1b7eEB24618c4B24c2733EC"
+  proxyAdmin: "0x823B2406490752fB50e1CABa809Bf643CD233553"
+  staticAggregationHookFactory: "0xC95eAdFEe7cB95Be3D206c40194Fae06305D0BAa"
+  staticAggregationIsmFactory: "0xCDAd38bA36b7bDb1a4B216eE9AcD9137BFC50f0e"
+  staticMerkleRootMultisigIsmFactory: "0xb679Be005381Ce016c69975F3Ae1E180e32d2330"
+  staticMerkleRootWeightedMultisigIsmFactory: "0x0b073Aa00Cf7c018574dDb0ae701a7dc58822075"
+  staticMessageIdMultisigIsmFactory: "0x8fA5aaCD4d14891938e20b3b461A7dE8C0c8C8B4"
+  staticMessageIdWeightedMultisigIsmFactory: "0xe1f0261666b550352007E7C017BdD9f268C74885"
+  testRecipient: "0x23dfF04a990440408311701C3212ED63BccD23EE"
+  validatorAnnounce: "0x3B25B046bf50E3D469bbF2610bf564f11a4dC8c2"
 pulsechain:
   aggregationHook: "0x7c46b24D6c5097526c1F8db141c8780941232191"
   domainRoutingIsm: "0xceC94cB0C1d128B36e2142bDd070e047f0E4B1CC"
@@ -4380,6 +4411,11 @@ snaxchain:
   testRecipient: "0xcDA455DfD9C938451BfaFC6FF0D497c8C0469C96"
   timelockController: "0x0000000000000000000000000000000000000000"
   validatorAnnounce: "0x60B8d195f1b2EcaC26d54b95C69E6399cFD64b53"
+solana:
+  interchainGasPaymaster: 68sWENgU5D4HCSjCSxnAtvP5kr87TJmC8VuWbQqMP3yx
+  mailbox: Cvm5BGQBVQ8WKGEtU4VQKHNjs4JyeBUph3jctFPDveW8
+  merkleTreeHook: Cvm5BGQBVQ8WKGEtU4VQKHNjs4JyeBUph3jctFPDveW8
+  validatorAnnounce: GULnyhi4bAkpciBEHcZ4iDZiWteBtPNH5rwg4iGxVugs
 solanamainnet:
   interchainGasPaymaster: JAvHW21tYXE9dtdG83DReqU2b4LUexFuCbtJT5tF8X6M
   interchainSecurityModule: LwNfVYMDzAe5dCJgA5CipTZcT34Eyf74zLr81K91jxk
