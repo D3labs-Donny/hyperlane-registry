@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="54.24 0 42.24 42.24">
+  <defs>
+    <linearGradient id="pruv-gradient" x1="80.56" y1="11.08" x2="73.82" y2="49.33" gradientTransform="translate(0 51.28) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4b8bc6"/>
+      <stop offset="1" stop-color="#65c4eb"/>
+    </linearGradient>
+  </defs>
+  <path d="M92.16,0l-23.22,42.24-10.35-20.71,4.73-4.73,5.88,11.76L84.87,0h7.28Z" fill="url(#pruv-gradient)"/>
+</svg>
